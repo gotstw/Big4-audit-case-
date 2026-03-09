@@ -1,1 +1,2 @@
-# Big4-audit-case-
+# Big4-audit-case
+This dataset contains operational, risk, and compliance-related observations for Big 4-style audit settings. Each row appears to represent an audit/compliance observation defined by organizational characteristics, risk burden, workload, audit effectiveness, and business impact. The prediction target is Client_Satisfaction_Score, a continuous variable representing client satisfaction on an assumed rating scale. This prediction task is meaningful because it connects internal audit/compliance execution quality to a client-facing outcome. If firms can anticipate satisfaction levels using operational variables, they can better manage staffing, risk response, and service quality.
